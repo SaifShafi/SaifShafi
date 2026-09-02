@@ -13,8 +13,9 @@ works — build the competing one and measure which wins.** Two expert-discovery
 evaluated head to head. A dependency-path SVM held to the same scoring function as a
 transformer. A guard test that fails the build if a secret is ever hardcoded again.
 
-**Currently looking for my next role** — AI/ML engineering or founding engineer, remote or
-Manchester-based. [saifhshafi@gmail.com](mailto:saifhshafi@gmail.com)
+**Currently looking for my next role** — full-stack, backend or AI engineering. Available
+immediately, no notice period. Remote UK, or hybrid and on-site anywhere I can reach from
+Manchester. [saifhshafi@gmail.com](mailto:saifhshafi@gmail.com)
 
 ---
 
@@ -37,6 +38,22 @@ paper: *Sensors* 2024, 24(10), 3112
 **[prism-portfolio-optimiser](https://github.com/SaifShafi/prism-portfolio-optimiser)** —
 Parses free-text investor briefs and builds a constraint-satisfying portfolio, live
 against a scoring server. StudentHack25, top 5.
+
+---
+
+### Open source
+
+**[elevenlabs/packages#994](https://github.com/elevenlabs/packages/pull/994)** —
+Async LiveKit room handlers in the ElevenLabs Agents SDK discarded their rejections, so a
+failure to attach the agent's audio surfaced as silence rather than as an error. Routed
+those rejections to `onError`. Three of the four tests I added fail against the previous
+behaviour, one of them asserting no unhandled rejection is emitted.
+
+**[elevenlabs/skills#121](https://github.com/elevenlabs/skills/issues/121)** —
+Their agent-skill eval harness was coupled to a single assistant CLI, so skills
+documented as assistant-neutral could only be verified on one assistant. Proposed and
+built a runner interface, with the behaviour-preservation checked by capturing the
+harness's argv, staging layout and trigger truth table before and after.
 
 ---
 
