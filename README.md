@@ -5,7 +5,7 @@ retrieval systems over messy real-world data.
 
 Most recently I worked on safety-of-the-line software used by UK rail infrastructure
 contractors: a Next.js/TypeScript platform and its React Native companion app, where a
-rendering bug in a signature flow is a compliance incident rather than a cosmetic one.
+rendering bug in a signature flow is a compliance incident.
 Before that, a loyalty and gift-card platform serving over a million users.
 
 The habit that runs through most of what I build: **don't ship the first approach that
